@@ -85,7 +85,7 @@ Word-Frequency-Analyzer/
 ├── data2.txt             Sample text files for testing
 ├── data3.txt             Sample text files for testing
 ├── data4.txt             Sample text files for testing
-├── data5.txt             Sample text files for testing
+├── data5.txt             Empty text files for testing
 ├── README.md
 └── report.pdf            Project document
 ```
