@@ -75,7 +75,7 @@ Top words:
   is              4
   ...
 ```
-See section 5 for the full output.
+See section 4 for the full output.
 
 ## 3. Folder and File Structure
 ```
